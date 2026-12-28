@@ -7,7 +7,7 @@
 This repo is the public window into it. The real vault stays private. This page and the [notes](notes/) folder update automatically every hour from it, through a [privacy filter](docs/privacy-filter.md).
 
 - **259 notes** in the private vault, **5 published** here
-- **653 commits** since 2026-04-07
+- **658 commits** since 2026-04-07
 - Notes per area: resources 103, projects 86, meta 32, areas 12, goals 9, reviews 5, (root) 4, learning 4, folds 3, people 1
 
 ---
@@ -96,7 +96,7 @@ Commits to the private vault per month:
 | 2026-09 | ▇ 12 |
 | 2026-10 | ▇ 6 |
 | 2026-11 | ▇▇▇▇▇▇▇ 69 |
-| 2026-12 | ▇▇▇▇▇▇▇▇▇▇▇▇ 115 |
+| 2026-12 | ▇▇▇▇▇▇▇▇▇▇▇▇ 120 |
 
 ## Use the idea yourself
 
@@ -109,4 +109,4 @@ Commits to the private vault per month:
 - [Andrej Karpathy's LLM Wiki pattern](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f), the underlying idea
 - Built and maintained by [Umair Jailani](https://github.com/UmairJailani) with Claude Code and Codex
 
-<sub>Last synced from the private vault: 2026-12-27 17:20 UTC</sub>
+<sub>Last synced from the private vault: 2026-12-28 11:24 UTC</sub>
